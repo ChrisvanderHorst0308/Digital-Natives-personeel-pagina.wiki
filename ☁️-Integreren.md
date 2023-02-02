@@ -1,0 +1,1 @@
+Om de website live te zetten heb ik gebruik gemaakt van github pages.
