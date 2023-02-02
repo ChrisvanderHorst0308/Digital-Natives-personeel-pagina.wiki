@@ -1,1 +1,8 @@
-Welcome to the the-startup-responsive-interactieve-website wiki!
+# Digital Natives 
+
+***
+
+Digital Natives is een digitale agency gevesticht in Amsterdam. Deze agency specialiseerd zich in design en development van digitale platformen. 
+
+
+
