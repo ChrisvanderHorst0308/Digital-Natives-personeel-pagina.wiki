@@ -23,5 +23,8 @@ Ik heb hier grid-layout-colums gebruikt. Met een ul er in. Van Koos heb ik de on
   grid-template-columns: repeat(_auto-fit, minmax(250px, 1fr)_);
 ```
 
+## Animated photos
+
+***
 
 [https://www.myheritage.nl/deep-nostalgia](https://www.myheritage.nl/deep-nostalgia)
