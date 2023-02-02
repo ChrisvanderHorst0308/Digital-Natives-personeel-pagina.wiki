@@ -1,0 +1,1 @@
+Als aller eerst heb de HTML elementen onder elkaar geplaatst en vervolgens zijn de juiste CSS-elementen toegevoegd. De profiel foto's van het team zijn omgezet naar geanimeerde foto's met behulp van Deep Nostalgia.
